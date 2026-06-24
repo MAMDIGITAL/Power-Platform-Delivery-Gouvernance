@@ -1,0 +1,19 @@
+{
+  "name": "power-platform-delivery",
+  "version": "0.2.0",
+  "description": "Methodologie de livraison et de gouvernance pour projets Dynamics 365 et Power Platform : conception (HLD/LLD/ADR), gouvernance de tenant (DLP, environnements, ALM, CoE), agents Copilot Studio et livrables de conseil. Inclut un agent d'architecte de solution pour les revues approfondies.",
+  "author": {
+    "name": "Mustapha AMRANI"
+  },
+  "license": "MIT",
+  "keywords": [
+    "power-platform",
+    "dynamics-365",
+    "dataverse",
+    "copilot-studio",
+    "gouvernance",
+    "architecture",
+    "alm",
+    "dlp"
+  ]
+}

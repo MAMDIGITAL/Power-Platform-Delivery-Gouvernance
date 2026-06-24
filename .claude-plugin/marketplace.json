@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "pp-d365-marketplace",
+  "description": "Marketplace de plugins pour consultants Power Platform & Dynamics 365.",
+  "owner": {
+    "name": "Mustapha AMRANI"
+  },
+  "plugins": [
+    {
+      "name": "power-platform-delivery",
+      "description": "Methodologie de livraison et de gouvernance Power Platform / Dynamics 365 : conception (HLD/LLD/ADR), gouvernance de tenant (DLP, environnements, ALM, CoE), agents Copilot Studio et livrables de conseil. Inclut un agent d'architecte de solution pour les revues approfondies.",
+      "category": "productivity",
+      "source": "./plugins/power-platform-delivery"
+    }
+  ]
+}
